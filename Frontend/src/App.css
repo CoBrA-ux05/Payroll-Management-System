@@ -1,0 +1,36 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  background: #eef2ff;
+}
+
+.app-shell {
+  min-height: 100vh;
+}
+
+.bg-gradient {
+  background: radial-gradient(circle at top left, rgba(102, 126, 234, 0.2), transparent 28%),
+    radial-gradient(circle at bottom right, rgba(118, 75, 162, 0.2), transparent 28%),
+    #eef2ff;
+}
+
+.card {
+  border: none;
+  border-radius: 1rem;
+}
+
+.card-title {
+  letter-spacing: 0.03em;
+}
+
+@media (max-width: 576px) {
+  .card {
+    border-radius: 1.25rem;
+  }
+}
